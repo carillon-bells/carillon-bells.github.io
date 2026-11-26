@@ -1,733 +1,274 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <meta charset="utf-8">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-GPWCTFRF87"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-GPWCTFRF87');
   </script>
-  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Download Westminster Chimes and Carillon Bells 8.1, the v7.2.4 upgrade package, user guides, and optional bell music collections.">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Find the right Westminster Chimes and Carillon Bells 9.0 package, read the setup and upgrade guides, and browse bell and hymn recordings.">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Westminster Chimes and Carillon Bells">
-  <meta property="og:title" content="Downloads for Westminster Chimes and Carillon Bells 8.1">
-  <meta property="og:description" content="Download the complete Carillon Bells 8.1 portable package, v7.2.4 upgrade package, guides, and optional music.">
-  <meta property="og:url" content="https://carillon-bells.github.io/downloads.html">
-  <meta property="og:image" content="https://carillon-bells.github.io/assets/main-screen.png">
-  <meta property="og:image:alt" content="Westminster Chimes and Carillon Bells 8.1 main screen">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Downloads for Westminster Chimes and Carillon Bells 8.1">
-  <meta name="twitter:description" content="Download the complete Carillon Bells 8.1 portable package, v7.2.4 upgrade package, guides, and optional music.">
-  <meta name="twitter:image" content="https://carillon-bells.github.io/assets/main-screen.png">
-  <meta name="twitter:image:alt" content="Westminster Chimes and Carillon Bells 8.1 main screen">
-  <meta name="theme-color" content="#0e4d5d">
+  <meta property="og:title" content="Downloads | Westminster Chimes and Carillon Bells 9.0">
+  <meta property="og:description" content="Version 9.0 software, step-by-step guides, and bell and hymn music.">
+  <meta name="theme-color" content="#142536">
+  <link rel="icon" href="assets/carillon-icon.ico" sizes="any">
+  <link rel="stylesheet" href="assets/site.css">
+  <title>Downloads | Westminster Chimes and Carillon Bells 9.0</title>
   <link rel="canonical" href="https://carillon-bells.github.io/downloads.html">
-  <link rel="icon" href="assets/blue-domed-church.png" type="image/png">
-  <title>Downloads | Westminster Chimes &amp; Carillon Bells 8.1</title>
-  <style>
-    :root {
-      --ink: #132f3a;
-      --muted: #52646c;
-      --teal: #176f83;
-      --teal-dark: #0e4d5d;
-      --blue: #2d63ae;
-      --blue-dark: #214f8f;
-      --gold: #c89b36;
-      --gold-pale: #fff6dc;
-      --paper: #ffffff;
-      --mist: #edf4f5;
-      --line: #c8d6da;
-      font-family: "Segoe UI", Arial, sans-serif;
-      color: var(--ink);
-      background: var(--paper);
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      color: var(--ink);
-      background: var(--paper);
-      line-height: 1.6;
-    }
-
-    a {
-      color: var(--blue);
-    }
-
-    a:focus-visible {
-      outline: 3px solid var(--gold);
-      outline-offset: 3px;
-    }
-
-    .skip-link {
-      position: absolute;
-      left: -9999px;
-      top: 0;
-      z-index: 100;
-      padding: 0.75rem 1rem;
-      color: #fff;
-      background: var(--ink);
-    }
-
-    .skip-link:focus {
-      left: 1rem;
-      top: 1rem;
-    }
-
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      border-bottom: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.97);
-    }
-
-    .header-inner,
-    .section-inner,
-    .hero-inner,
-    .footer-inner {
-      width: min(1180px, calc(100% - 40px));
-      margin: 0 auto;
-    }
-
-    .header-inner {
-      min-height: 74px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.5rem;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.7rem;
-      color: var(--ink);
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    .brand img {
-      width: 34px;
-      height: 34px;
-    }
-
-    .site-nav {
-      display: flex;
-      align-items: center;
-      gap: 1.2rem;
-      flex-wrap: wrap;
-    }
-
-    .site-nav a {
-      color: var(--ink);
-      font-size: 0.95rem;
-      font-weight: 600;
-      text-decoration: none;
-    }
-
-    .site-nav a:hover {
-      color: var(--teal);
-    }
-
-    .hero {
-      min-height: 360px;
-      display: flex;
-      align-items: center;
-      color: #fff;
-      background-image: url("assets/main-screen.png");
-      background-color: #add3df;
-      background-position: center -55px;
-      background-repeat: no-repeat;
-      background-size: cover;
-      box-shadow: inset 0 0 0 1000px rgba(8, 32, 43, 0.74);
-    }
-
-    .hero-inner {
-      padding: 3.6rem 0 4.2rem;
-    }
-
-    .eyebrow {
-      margin: 0 0 0.65rem;
-      color: #f3cc6c;
-      font-size: 0.88rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0;
-    }
-
-    .hero h1 {
-      max-width: 1180px;
-      margin: 0;
-      font-size: clamp(2.6rem, 6vw, 4.7rem);
-      line-height: 1.04;
-      letter-spacing: 0;
-    }
-
-    .hero p:not(.eyebrow) {
-      max-width: 760px;
-      margin: 1rem 0 0;
-      font-size: clamp(1.05rem, 2vw, 1.28rem);
-    }
-
-    .hero-actions,
-    .inline-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-top: 1.6rem;
-    }
-
-    .button {
-      min-height: 46px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 0.7rem 1.05rem;
-      border: 1px solid transparent;
-      border-radius: 4px;
-      color: #fff;
-      background: var(--blue);
-      font-weight: 700;
-      text-align: center;
-      text-decoration: none;
-    }
-
-    .button:hover {
-      background: var(--blue-dark);
-    }
-
-    .button-gold {
-      color: #162c34;
-      background: #f1c85f;
-    }
-
-    .button-gold:hover {
-      background: #ddb042;
-    }
-
-    .button-outline {
-      border-color: var(--teal-dark);
-      color: var(--teal-dark);
-      background: transparent;
-    }
-
-    .button-outline:hover {
-      color: #fff;
-      background: var(--teal-dark);
-    }
-
-    section {
-      scroll-margin-top: 86px;
-    }
-
-    .content-section {
-      padding: 4.5rem 0;
-    }
-
-    .content-section.alt {
-      background: var(--mist);
-    }
-
-    .section-heading {
-      max-width: 800px;
-      margin-bottom: 2rem;
-    }
-
-    .section-heading h2 {
-      margin: 0 0 0.65rem;
-      font-size: clamp(2rem, 4vw, 3rem);
-      line-height: 1.12;
-      letter-spacing: 0;
-    }
-
-    .section-heading p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 1.08rem;
-    }
-
-    .software-list,
-    .guide-list {
-      border-top: 1px solid var(--line);
-    }
-
-    .software-row,
-    .guide-row {
-      display: grid;
-      grid-template-columns: minmax(210px, 0.85fr) minmax(280px, 1.6fr) auto;
-      align-items: center;
-      gap: 1.5rem;
-      padding: 1.45rem 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .software-row h3,
-    .software-row p,
-    .guide-row h3,
-    .guide-row p {
-      margin: 0;
-    }
-
-    .software-row p,
-    .guide-row p {
-      color: var(--muted);
-    }
-
-    .file-size {
-      display: block;
-      margin-top: 0.25rem;
-      color: var(--teal-dark);
-      font-size: 0.92rem;
-      font-weight: 700;
-    }
-
-    .notice-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1rem;
-      margin-top: 1.5rem;
-    }
-
-    .notice {
-      padding: 1.05rem 1.15rem;
-      border-left: 5px solid var(--gold);
-      background: var(--gold-pale);
-    }
-
-    .notice p {
-      margin: 0.35rem 0 0;
-    }
-
-    .checksum-list {
-      margin: 0.75rem 0 0;
-      padding-left: 1.25rem;
-    }
-
-    .checksum-list li + li {
-      margin-top: 0.65rem;
-    }
-
-    .checksum-list code {
-      overflow-wrap: anywhere;
-      word-break: break-word;
-    }
-
-    .music-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0 2rem;
-      border-top: 1px solid var(--line);
-    }
-
-    .music-item {
-      min-height: 100px;
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      align-items: center;
-      gap: 1rem;
-      padding: 1.1rem 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .music-item h3 {
-      margin: 0;
-      font-size: 1.05rem;
-      letter-spacing: 0;
-    }
-
-    .music-item p {
-      margin: 0.15rem 0 0;
-      color: var(--muted);
-    }
-
-    .music-item .button {
-      min-width: 116px;
-    }
-
-    .steps {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 1rem;
-      margin: 2rem 0 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .steps li {
-      padding: 1.1rem;
-      border: 1px solid var(--line);
-      border-top: 5px solid var(--teal);
-      border-radius: 6px;
-      background: #fff;
-    }
-
-    .step-number {
-      display: block;
-      color: #8b641a;
-      font-weight: 800;
-    }
-
-    .contact-band {
-      color: #fff;
-      background: var(--ink);
-    }
-
-    .contact-band .section-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 2rem;
-    }
-
-    .contact-band h2,
-    .contact-band p {
-      margin: 0;
-    }
-
-    .contact-band p {
-      color: #d8e4e7;
-    }
-
-    .contact-link {
-      color: #f3cc6c;
-      font-size: 1.2rem;
-      font-weight: 800;
-    }
-
-    .site-footer {
-      padding: 2rem 0;
-      border-top: 1px solid #39515a;
-      color: #d8e4e7;
-      background: var(--ink);
-    }
-
-    .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.5rem;
-      flex-wrap: wrap;
-    }
-
-    .site-footer p {
-      margin: 0;
-    }
-
-    .site-footer a {
-      color: #f3cc6c;
-    }
-
-    @media (max-width: 900px) {
-      .site-header {
-        position: static;
-      }
-
-      .header-inner {
-        align-items: flex-start;
-        flex-direction: column;
-        padding: 1rem 0;
-      }
-
-      .software-row,
-      .guide-row {
-        grid-template-columns: 1fr;
-        gap: 0.6rem;
-      }
-
-      .software-row .button,
-      .guide-row .button {
-        justify-self: start;
-      }
-
-      .steps {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 660px) {
-      .header-inner,
-      .section-inner,
-      .hero-inner,
-      .footer-inner {
-        width: min(100% - 28px, 1180px);
-      }
-
-      .brand {
-        font-size: 0.95rem;
-      }
-
-      .site-nav {
-        display: grid;
-        grid-template-columns: repeat(3, auto);
-        gap: 0.75rem 1rem;
-      }
-
-      .hero {
-        min-height: 410px;
-        background-position: 31% -48px;
-      }
-
-      .hero-inner {
-        padding: 3.2rem 0 3.8rem;
-      }
-
-      .content-section {
-        padding: 3.5rem 0;
-      }
-
-      .notice-grid,
-      .music-grid,
-      .steps {
-        grid-template-columns: 1fr;
-      }
-
-      .music-item {
-        grid-template-columns: 1fr;
-      }
-
-      .music-item .button {
-        justify-self: start;
-      }
-
-      .contact-band .section-inner {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-    }
-  </style>
+  <meta property="og:url" content="https://carillon-bells.github.io/downloads.html">
+  <meta property="og:image" content="https://carillon-bells.github.io/assets/westminster.webp">
+  <meta name="twitter:image" content="https://carillon-bells.github.io/assets/westminster.webp">
+  <meta name="twitter:title" content="Downloads | Westminster Chimes and Carillon Bells 9.0">
+  <meta name="twitter:description" content="Find the right Westminster Chimes and Carillon Bells 9.0 package, read the setup and upgrade guides, and browse bell and hymn recordings.">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Westminster Chimes and Carillon Bells home">
-        <img src="assets/blue-domed-church.png" alt="Carillon Bells church icon">
-        <span>Westminster Chimes &amp; Carillon Bells</span>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" translate="no">
+        <img src="assets/carillon-icon.ico" alt="" width="42" height="42">
+        <span class="notranslate">Westminster Chimes and Carillon Bells</span>
       </a>
-      <nav class="site-nav" aria-label="Download navigation">
+      <nav class="site-nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
-        <a href="#software">Software</a>
-        <a href="#guides">Guides</a>
-        <a href="#music-a-z">Music A-Z</a>
-        <a href="#hymnals">Hymnals</a>
-        <a href="#instructions">Instructions</a>
+        <a href="index.html#whats-new">What's new</a>
+        <a href="downloads.html" aria-current="page">Downloads</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
-    <section class="hero" aria-labelledby="download-title">
-      <div class="hero-inner">
-        <p class="eyebrow">Official software, guides, and optional music</p>
-        <h1 id="download-title">Downloads for Version 8.1</h1>
-        <p>Get the latest portable Carillon software, upgrade an existing v7.2.4 installation, or choose from more than 7,000 optional bell and hymn arrangements.</p>
-        <div class="hero-actions">
-          <a class="button button-gold" href="https://github.com/tmartindub/Carillon8_1/releases/download/v8.1.0/CarillonBells_8_1_Portable_Full.zip">Download the Full Package</a>
-          <a class="button" href="https://github.com/tmartindub/Carillon8_1/releases/download/v8.1.0/CarillonBells_7_2_4_to_8_1_Upgrade.zip">Upgrade from v7.2.4</a>
+    <section class="page-intro" aria-labelledby="download-title">
+      <div class="wrap flow">
+        <p class="eyebrow">Version 9.0</p>
+        <h1 id="download-title">Downloads and guides</h1>
+        <p>Find what you need to set up a new bell system or update the one you already use. Follow the step-by-step guides and browse recordings for your schedule.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#software">Choose a package</a>
+          <a class="button button-secondary" href="guides/quick-start.pdf" type="application/pdf">Read the Quick Start Guide</a>
+        </div>
+        <nav class="jump-links" aria-label="On this page">
+          <a href="#guides">Guides</a>
+          <a href="#music-a-z">Music by title</a>
+          <a href="#hymnals">Hymnals</a>
+          <a href="#instructions">Setup instructions</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section" id="software" aria-labelledby="software-title">
+      <div class="wrap flow">
+        <div class="section-heading">
+          <h2 id="software-title">Choose a software package</h2>
+          <p>Pick <strong>New Install</strong> if you’re starting from scratch or <strong>Upgrade</strong> if you already run the bells. To check which package fits your computer, open Windows <strong>Settings</strong>, choose <strong>System</strong>, then <strong>About</strong>. Look for <strong>System type</strong> to see whether your PC uses 32-bit Windows or 64-bit Windows on an x64 processor.</p>
+        </div>
+        <div class="grid grid-two">
+          <article class="card flow">
+            <h3>New Install</h3>
+            <p>Use an empty USB flash drive, a small storage device you plug into the computer. The package includes the program, a starter chime schedule, recordings, and instructions.</p>
+            <div class="button-row">
+              <a class="button button-primary" href="https://github.com/tmartindub/CarillonBells-9.0/releases/download/v9.0.0/CarillonBells_9_0_USB_New_Install_win-x86_Package_Setup.zip">Download 32-bit Installer ZIP (291 MB)</a>
+              <a class="button button-primary" href="https://github.com/tmartindub/CarillonBells-9.0/releases/download/v9.0.0/CarillonBells_9_0_USB_New_Install_win-x64_Package_Setup.zip">Download 64-bit Installer ZIP (295 MB)</a>
+            </div>
+            <details>
+              <summary>SHA-256 checksums</summary>
+              <p>32-bit: <code class="notranslate" translate="no">073747c0eed95a54c08b8fe4ebde4d8c52087d104ae8005101c51f52ce1408e6</code></p>
+              <p>64-bit: <code class="notranslate" translate="no">9d1d4e74b86aa40b883305ff2830e6d1cb5756572800c584dfad91b81fec00de</code></p>
+            </details>
+            <a class="button button-secondary" href="guides/quick-start.pdf" type="application/pdf">Read the Quick Start Guide</a>
+          </article>
+          <article class="card flow">
+            <h3>Upgrade from 7.2.4 or 8.1</h3>
+              <p>Read the <a href="guides/migration-guide.pdf">Database Migration Guide</a> and save a complete backup first. This package supports two methods: start <code class="notranslate" translate="no">CarillonBells.exe</code> to upgrade the existing database in place, or start <code class="notranslate" translate="no">CarillonMigration.exe</code> to create a separate v9 copy. Choose before starting either program. A later copy does not undo an earlier in-place upgrade. The guide explains checks and recovery for each method.</p>
+              <div class="button-row">
+              <a class="button button-primary" href="https://github.com/tmartindub/CarillonBells-9.0/releases/download/v9.0.0/CarillonBells_9_0_USB_Upgrade_win-x86_Package_Setup.zip">Download 32-bit Installer ZIP (125 MB)</a>
+              <a class="button button-primary" href="https://github.com/tmartindub/CarillonBells-9.0/releases/download/v9.0.0/CarillonBells_9_0_USB_Upgrade_win-x64_Package_Setup.zip">Download 64-bit Installer ZIP (133 MB)</a>
+            </div>
+            <details>
+              <summary>SHA-256 checksums</summary>
+              <p>32-bit: <code class="notranslate" translate="no">42709c918ed4848d183589e7c086661826c6be52fcbab71faf616604261b11f2</code></p>
+              <p>64-bit: <code class="notranslate" translate="no">ccd0b97b2ee79e7f563a2ab1a0e4a91a8b1f836a1119dc9a8f52e9da51da764e</code></p>
+            </details>
+            <a class="button button-secondary" href="guides/migration-guide.pdf" type="application/pdf">Read the Database Migration Guide</a>
+          </article>
+        </div>
+        <div class="notice flow" id="version-8-1">
+          <h3>Keeping version 8.1?</h3>
+          <p>Version 8.1 remains available. Its original release files and source repository are preserved.</p>
+          <p><a href="https://github.com/tmartindub/Carillon8_1/releases/download/v8.1.0/CarillonBells_8_1_Portable_Full.zip">Download the 8.1 full package</a> · <a href="https://github.com/tmartindub/Carillon8_1/releases/download/v8.1.0/CarillonBells_7_2_4_to_8_1_Upgrade.zip">Download the 7.2.4-to-8.1 upgrade</a> · <a href="v8.1/index.html">View the original 8.1 website and guides</a></p>
+        </div>
+        <div class="notice flow">
+          <p>Each package includes the software the program needs to run. If you’re using an older computer, check <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows#supported-versions">Microsoft’s list of supported Windows versions</a>.</p>
+        </div>
+        <div class="card source-panel">
+          <div>
+            <h3>Open-source software</h3>
+            <p>Version 9 has been rewritten in <span class="notranslate" translate="no">C#</span> using <span class="notranslate" translate="no">Windows Presentation Foundation (WPF)</span>, replacing the <span class="notranslate" translate="no">Delphi</span> implementation used in version 8.1. The v9 source download contains the <span class="notranslate" translate="no">C#</span> project and <span class="notranslate" translate="no">XAML</span> interface definitions.</p>
+            <p>Available under the Apache License 2.0.</p>
+          </div>
+          <a class="button button-primary" href="https://github.com/tmartindub/CarillonBells-9.0">Get the source code from GitHub</a>
         </div>
       </div>
     </section>
 
-    <section class="content-section" id="software">
-      <div class="section-inner">
+    <section class="section section-accent" id="guides" aria-labelledby="guides-title">
+      <div class="wrap flow">
         <div class="section-heading">
-          <p class="eyebrow">Start here</p>
-          <h2>Carillon 8.1 software</h2>
-          <p>Version 8.1 is the current release. Both packages include the September 23, 2026 maintenance update. Choose the complete portable package or the v7.2.4 upgrade package below.</p>
-          <p>Already using v8.1? Close Carillon and replace only <strong class="notranslate" translate="no">Carillon.exe</strong> from the updated package. Keep your existing database, settings, and music. <a href="index.html#maintenance-update">Read the maintenance update details.</a></p>
+          <h2 id="guides-title">Version 9.0 guides</h2>
+          <p>Get the first scheduled chime playing, learn daily operations, or review the upgrade procedure before copying any files.</p>
         </div>
-
-        <div class="software-list">
-          <article class="software-row">
-            <div>
-              <h3>Complete portable package</h3>
-              <span class="file-size">Approximately 257 MB</span>
-            </div>
-            <p>For a new installation or complete flash-drive replacement. Includes Carillon 8.1, required support files, sample database, help, converter, documentation, and the standard Music folder.</p>
-            <a class="button" href="https://github.com/tmartindub/Carillon8_1/releases/download/v8.1.0/CarillonBells_8_1_Portable_Full.zip">Download Full Package</a>
+        <div class="grid grid-two">
+          <article class="card flow">
+            <h3>Quick Start Guide</h3>
+            <p>Download the Installer ZIP, extract it on your computer, install onto the USB, and test a chime and its schedule.</p>
+            <a href="guides/quick-start.pdf" type="application/pdf">Read Quick Start (PDF)</a>
           </article>
-          <article class="software-row">
-            <div>
-              <h3>v7.2.4 to v8.1 upgrade package</h3>
-              <span class="file-size">Approximately 20 MB</span>
-            </div>
-            <p>For an existing v7.2.4 installation. Includes Carillon 8.1, required runtime files, the database converter, and instructions. It contains no database or Music folder, and the converter creates a dated backup before upgrading the existing database.</p>
-            <a class="button" href="https://github.com/tmartindub/Carillon8_1/releases/download/v8.1.0/CarillonBells_7_2_4_to_8_1_Upgrade.zip">Download Upgrade Package</a>
-          </article>
-        </div>
-
-        <div class="notice-grid">
-          <div class="notice">
-            <strong>Optional music is downloaded separately.</strong>
-            <p>The complete package includes the standard Music folder. Larger optional bell and hymn collections are available farther down this page.</p>
-          </div>
-          <div class="notice">
-            <strong>Verify the software downloads.</strong>
-            <p>After downloading, compare the file's SHA-256 value with the official value below.</p>
-            <ul class="checksum-list">
-              <li><strong>Full portable package:</strong> <code>6CCB3C1863F7EE8C82847696A67AAC9DE4896BB1D5E0C4C65E9B25EC8B0860E3</code></li>
-              <li><strong>v7.2.4 upgrade package:</strong> <code>AEE41EB4281D7CAE1FF72A2B91D8FA4184576E734B69FB7557BE825730479DDC</code></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="content-section alt" id="guides">
-      <div class="section-inner">
-        <div class="section-heading">
-          <p class="eyebrow">Read before setup</p>
-          <h2>Version 8.1 documentation</h2>
-          <p>The User Guide covers daily operation. The Conversion Guide explains the v7.2.4 upgrade. The Engineering Guide is available for technical reference.</p>
-        </div>
-
-        <div class="guide-list">
-          <article class="guide-row">
+          <article class="card flow">
             <h3>User Guide</h3>
-            <p>Installation, scheduling, groups, silence windows, random music, themes, email, logs, and routine operation.</p>
-            <a class="button button-outline" href="https://github.com/tmartindub/Carillon8_1/releases/download/v8.1.0/Westminster_Chimes_and_Carillon_Bells_8_1_User_Guide.pdf" aria-label="Open the User Guide PDF">Open PDF</a>
+            <p>Manage playlists, set silence windows, rotate seasonal music, and check reports and playback logs.</p>
+            <a href="guides/user-guide.pdf" type="application/pdf">Read the User Guide (PDF)</a>
           </article>
-          <article class="guide-row">
-            <h3>Conversion to v8.1</h3>
-            <p>Step-by-step instructions for backing up and converting an existing v7.2.4 portable database.</p>
-            <a class="button button-outline" href="https://github.com/tmartindub/Carillon8_1/releases/download/v8.1.0/ConversionTo8_1.pdf" aria-label="Open the Conversion to v8.1 PDF">Open PDF</a>
+          <article class="card flow">
+            <h3>Database Migration Guide</h3>
+            <p>Find the steps for your current version and learn how to keep your schedule and music on the same drive.</p>
+            <a href="guides/migration-guide.pdf" type="application/pdf">Read the Migration Guide (PDF)</a>
           </article>
-          <article class="guide-row">
+          <article class="card flow">
             <h3>Engineering Guide</h3>
-            <p>Technical information for maintainers, advanced users, and future development work.</p>
-            <a class="button button-outline" href="https://github.com/tmartindub/Carillon8_1/releases/download/v8.1.0/Westminster_Chimes_and_Carillon_Bells_8_1_Engineering_Guide.pdf" aria-label="Open the Engineering Guide PDF">Open PDF</a>
+            <p>Review the application design, database, packaging, and validation procedures.</p>
+            <a href="guides/engineering-guide.pdf" type="application/pdf">Read the Engineering Guide (PDF)</a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="content-section" id="music-a-z">
-      <div class="section-inner">
+    <section class="section" id="music-a-z" aria-labelledby="music-title">
+      <div class="wrap flow">
         <div class="section-heading">
-          <p class="eyebrow">Optional music library</p>
-          <h2>Bell and hymn music A-Z</h2>
-          <p>Choose only the music groups you need. These ZIP files are large, so check the available storage space on the computer and USB flash drive before downloading.</p>
+          <h2 id="music-title">Bell and hymn music</h2>
+          <p>Browse the optional audio collections by title. The links open the existing Dropbox library, with larger collections offered as separate ZIP files.</p>
         </div>
-
-        <div class="music-grid">
-          <article class="music-item">
-            <div><h3>Bell Music #-B</h3><p>511 MB</p></div>
-            <a class="button button-outline" href="https://www.dropbox.com/scl/fi/004bxrvmoxiw8nlcpb7ec/Bell-Music-B.zip?rlkey=m2mhqj6io8gd5v9k6epw9ac11&amp;dl=1" aria-label="Download Bell Music numbers and A through B">Download</a>
-          </article>
-          <article class="music-item">
-            <div><h3>Bell Music C-F</h3><p>569 MB</p></div>
-            <a class="button button-outline" href="https://www.dropbox.com/scl/fi/9t65tywwkjsr841hsrytk/Bell-Music-C-F.zip?rlkey=fll8ks00o0xza5lncq0wgkooj&amp;dl=1" aria-label="Download Bell Music C through F">Download</a>
-          </article>
-          <article class="music-item">
-            <div><h3>Bell Music G-H</h3><p>292 MB</p></div>
-            <a class="button button-outline" href="https://www.dropbox.com/scl/fi/7zv0w4wmw18x6w14nenqs/Bell-Music-G-H.zip?rlkey=llrbaevwx4rjyixobwo0u4i13&amp;dl=1" aria-label="Download Bell Music G through H">Download</a>
-          </article>
-          <article class="music-item">
-            <div><h3>Bell Music I-J</h3><p>735 MB</p></div>
-            <a class="button button-outline" href="https://www.dropbox.com/scl/fi/d6wh85wxsl816ugr21tpx/Bell-Music-I-J.zip?rlkey=p8bkbuf2sx1j66rxjrcuy06qa&amp;dl=1" aria-label="Download Bell Music I through J">Download</a>
-          </article>
-          <article class="music-item">
-            <div><h3>Bell Music K-M</h3><p>550 MB</p></div>
-            <a class="button button-outline" href="https://www.dropbox.com/scl/fi/wkubn6mmyprr8bnljsb7p/Bell-Music-K-M.zip?rlkey=5kcevbal6komae252d6yalbv3&amp;dl=1" aria-label="Download Bell Music K through M">Download</a>
-          </article>
-          <article class="music-item">
-            <div><h3>Bell Music N-O</h3><p>635 MB</p></div>
-            <a class="button button-outline" href="https://www.dropbox.com/scl/fi/cspc9c5d06162omf5irvg/Bell-Music-N-O.zip?rlkey=eg4fus9w0mnrnlb3zqec17o5u&amp;dl=1" aria-label="Download Bell Music N through O">Download</a>
-          </article>
-          <article class="music-item">
-            <div><h3>Bell Music P-T</h3><p>1 GB</p></div>
-            <a class="button button-outline" href="https://www.dropbox.com/scl/fi/73wsod9nxluhrugoi17et/Bell-Music-P-T.zip?rlkey=76x095baf025y18yqa1o1fdpn&amp;dl=1" aria-label="Download Bell Music P through T">Download</a>
-          </article>
-          <article class="music-item">
-            <div><h3>Bell Music U-Z</h3><p>240 MB</p></div>
-            <a class="button button-outline" href="https://www.dropbox.com/scl/fi/68tultdxbn2rvofumagzb/Bell-Music-U-Z.zip?rlkey=60uwe1mxfm22iafv8q4swkr4q&amp;dl=1" aria-label="Download Bell Music U through Z">Download</a>
-          </article>
-        </div>
+        <ul class="link-list music-list">
+          <li>
+            <div><strong>Bell Music #-B</strong><p>511 MB</p></div>
+            <a class="button button-secondary" href="https://www.dropbox.com/scl/fi/004bxrvmoxiw8nlcpb7ec/Bell-Music-B.zip?rlkey=m2mhqj6io8gd5v9k6epw9ac11&amp;dl=1" aria-label="Download Bell Music numbers and A through B">Download</a>
+          </li>
+          <li>
+            <div><strong>Bell Music C-F</strong><p>569 MB</p></div>
+            <a class="button button-secondary" href="https://www.dropbox.com/scl/fi/9t65tywwkjsr841hsrytk/Bell-Music-C-F.zip?rlkey=fll8ks00o0xza5lncq0wgkooj&amp;dl=1" aria-label="Download Bell Music C through F">Download</a>
+          </li>
+          <li>
+            <div><strong>Bell Music G-H</strong><p>292 MB</p></div>
+            <a class="button button-secondary" href="https://www.dropbox.com/scl/fi/7zv0w4wmw18x6w14nenqs/Bell-Music-G-H.zip?rlkey=llrbaevwx4rjyixobwo0u4i13&amp;dl=1" aria-label="Download Bell Music G through H">Download</a>
+          </li>
+          <li>
+            <div><strong>Bell Music I-J</strong><p>735 MB</p></div>
+            <a class="button button-secondary" href="https://www.dropbox.com/scl/fi/d6wh85wxsl816ugr21tpx/Bell-Music-I-J.zip?rlkey=p8bkbuf2sx1j66rxjrcuy06qa&amp;dl=1" aria-label="Download Bell Music I through J">Download</a>
+          </li>
+          <li>
+            <div><strong>Bell Music K-M</strong><p>550 MB</p></div>
+            <a class="button button-secondary" href="https://www.dropbox.com/scl/fi/wkubn6mmyprr8bnljsb7p/Bell-Music-K-M.zip?rlkey=5kcevbal6komae252d6yalbv3&amp;dl=1" aria-label="Download Bell Music K through M">Download</a>
+          </li>
+          <li>
+            <div><strong>Bell Music N-O</strong><p>635 MB</p></div>
+            <a class="button button-secondary" href="https://www.dropbox.com/scl/fi/cspc9c5d06162omf5irvg/Bell-Music-N-O.zip?rlkey=eg4fus9w0mnrnlb3zqec17o5u&amp;dl=1" aria-label="Download Bell Music N through O">Download</a>
+          </li>
+          <li>
+            <div><strong>Bell Music P-T</strong><p>1 GB</p></div>
+            <a class="button button-secondary" href="https://www.dropbox.com/scl/fi/73wsod9nxluhrugoi17et/Bell-Music-P-T.zip?rlkey=76x095baf025y18yqa1o1fdpn&amp;dl=1" aria-label="Download Bell Music P through T">Download</a>
+          </li>
+          <li>
+            <div><strong>Bell Music U-Z</strong><p>240 MB</p></div>
+            <a class="button button-secondary" href="https://www.dropbox.com/scl/fi/68tultdxbn2rvofumagzb/Bell-Music-U-Z.zip?rlkey=60uwe1mxfm22iafv8q4swkr4q&amp;dl=1" aria-label="Download Bell Music U through Z">Download</a>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section class="content-section alt" id="hymnals">
-      <div class="section-inner">
+    <section class="section section-accent" id="hymnals" aria-labelledby="hymnals-title">
+      <div class="wrap flow">
         <div class="section-heading">
-          <p class="eyebrow">Optional denomination collections</p>
-          <h2>Denomination-specific hymns</h2>
-          <p>These links open folders containing ZIP files. Some familiar hymns appear in more than one collection, so duplicates are possible. Folder downloads range from approximately 197 MB to 2.5 GB.</p>
+          <h2 id="hymnals-title">Hymnal collections</h2>
+          <p>Browse collections by tradition and choose recordings for your services, concerts, or community events.</p>
         </div>
-
-        <div class="music-grid">
-          <article class="music-item">
-            <div><h3>Catholic Hymns</h3><p>2.3 GB folder</p></div>
-            <a class="button button-outline" href="https://www.dropbox.com/scl/fo/f7ikozdyy0jsp3t0qvq0m/AGEC7nsgMZrTskiD4I26AXo?rlkey=ao821dhp636oaa4igett7illo&amp;dl=1" aria-label="Open the Catholic Hymns folder">Open Folder</a>
-          </article>
-          <article class="music-item">
-            <div><h3>Presbyterian Trinity Hymnal 1</h3><p>2.2 GB folder</p></div>
-            <a class="button button-outline" href="https://www.dropbox.com/scl/fo/ujxs9vdqefwqowxq3h1u4/ABqa54JK4g2_I4g-Huz0qNU?rlkey=ku2hxpaerpse62y8kq3s6ryj5&amp;dl=1" aria-label="Open the Presbyterian Trinity Hymnal 1 folder">Open Folder</a>
-          </article>
-          <article class="music-item">
-            <div><h3>Presbyterian Trinity Hymnal 2</h3><p>2.5 GB folder</p></div>
-            <a class="button button-outline" href="https://www.dropbox.com/scl/fo/pvjrr673ok8xvxa1ym23o/APTU-YH9GPLVxNLKJIJKlMI?rlkey=98z9nlqa1oxdtyw6o74l2x9iw&amp;dl=1" aria-label="Open the Presbyterian Trinity Hymnal 2 folder">Open Folder</a>
-          </article>
-          <article class="music-item">
-            <div><h3>Other Hymns and Gospel Music</h3><p>197 MB folder</p></div>
-            <a class="button button-outline" href="https://www.dropbox.com/scl/fo/e67x87y5wt3iyow2i232h/AHtJSukHNP2kzzUK9Q1WKWQ?rlkey=xu84ybxau4u1s2awwkxwwdhkt&amp;dl=1" aria-label="Open the Other Hymns and Gospel Music folder">Open Folder</a>
-          </article>
-          <article class="music-item">
-            <div><h3>Seventh-day Adventist Hymnal</h3><p>1.5 GB folder</p></div>
-            <a class="button button-outline" href="https://www.dropbox.com/scl/fo/lehd4bdgwznpx6205fig3/ALPQacbnYwpRKj9rymdQ-U8?rlkey=acfxt0tjc0jdy51sbppx7i63i&amp;dl=1" aria-label="Open the Seventh-day Adventist Hymnal folder">Open Folder</a>
-          </article>
-        </div>
+        <ul class="link-list music-list">
+          <li>
+            <div><strong>Catholic Hymns</strong><p>2.3 GB folder</p></div>
+            <a class="button button-secondary" href="https://www.dropbox.com/scl/fo/f7ikozdyy0jsp3t0qvq0m/AGEC7nsgMZrTskiD4I26AXo?rlkey=ao821dhp636oaa4igett7illo&amp;dl=1" aria-label="Open the Catholic Hymns folder">Open folder</a>
+          </li>
+          <li>
+            <div><strong>Presbyterian Trinity Hymnal 1</strong><p>2.2 GB folder</p></div>
+            <a class="button button-secondary" href="https://www.dropbox.com/scl/fo/ujxs9vdqefwqowxq3h1u4/ABqa54JK4g2_I4g-Huz0qNU?rlkey=ku2hxpaerpse62y8kq3s6ryj5&amp;dl=1" aria-label="Open the Presbyterian Trinity Hymnal 1 folder">Open folder</a>
+          </li>
+          <li>
+            <div><strong>Presbyterian Trinity Hymnal 2</strong><p>2.5 GB folder</p></div>
+            <a class="button button-secondary" href="https://www.dropbox.com/scl/fo/pvjrr673ok8xvxa1ym23o/APTU-YH9GPLVxNLKJIJKlMI?rlkey=98z9nlqa1oxdtyw6o74l2x9iw&amp;dl=1" aria-label="Open the Presbyterian Trinity Hymnal 2 folder">Open folder</a>
+          </li>
+          <li>
+            <div><strong>Other Hymns and Gospel Music</strong><p>197 MB folder</p></div>
+            <a class="button button-secondary" href="https://www.dropbox.com/scl/fo/e67x87y5wt3iyow2i232h/AHtJSukHNP2kzzUK9Q1WKWQ?rlkey=xu84ybxau4u1s2awwkxwwdhkt&amp;dl=1" aria-label="Open the Other Hymns and Gospel Music folder">Open folder</a>
+          </li>
+          <li>
+            <div><strong>Seventh-day Adventist Hymnal</strong><p>1.5 GB folder</p></div>
+            <a class="button button-secondary" href="https://www.dropbox.com/scl/fo/lehd4bdgwznpx6205fig3/ALPQacbnYwpRKj9rymdQ-U8?rlkey=acfxt0tjc0jdy51sbppx7i63i&amp;dl=1" aria-label="Open the Seventh-day Adventist Hymnal folder">Open folder</a>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section class="content-section" id="instructions">
-      <div class="section-inner">
+    <section class="section" id="instructions" aria-labelledby="instructions-title">
+      <div class="wrap flow">
         <div class="section-heading">
-          <p class="eyebrow">Simple portable setup</p>
-          <h2>After downloading</h2>
-          <p>ZIP files must be extracted before use. Do not run Carillon or music directly from inside a compressed ZIP file.</p>
+          <h2 id="instructions-title">Set up your flash drive</h2>
+          <p>Plug the flash drive into the computer you’ll use to run the bells. Open <strong>File Explorer</strong> and look under <strong>This PC</strong> for the drive.</p>
         </div>
-
-        <ol class="steps">
-          <li><span class="step-number">Step 1</span>Download the selected software, guide, or music collection to the computer.</li>
-          <li><span class="step-number">Step 2</span>Right-click the ZIP file and choose <strong>Extract All</strong>.</li>
-          <li><span class="step-number">Step 3</span>For a new installation, copy the full package contents to the USB flash-drive root. For an upgrade, copy the upgrade-package contents over the existing v7.2.4 files and allow Windows to replace matching program files.</li>
-          <li><span class="step-number">Step 4</span>For a new installation, start Carillon from the flash drive. For an upgrade, run <code>CarillonDBUpgrade724To81.exe</code>, back up and upgrade <code>databases\carillon.db</code>, and start Carillon only after the converter reports success.</li>
+        <ol class="installation-steps">
+          <li><strong>Choose a package.</strong> Use New Install for an empty flash drive or Upgrade for a drive that already runs 7.2.4 or 8.1. Download the Installer ZIP for your Windows type. It contains Setup, a PDF guide and <code class="notranslate" translate="no">START_HERE.txt</code>; no second download is needed.</li>
+          <li><strong>Put the files on the flash drive.</strong> Close the older program first if you’re upgrading. Right-click the Installer ZIP and choose <strong>Extract All</strong> to unpack it into a folder on your computer. In that extracted folder, double-click the Setup EXE. Select your USB folder, click <strong>Install</strong>, then <strong>Verify</strong>. For New Install, use an empty USB. For Upgrade, select the existing folder beside databases. Do not run Setup from inside the ZIP.</li>
+          <li><strong>Start the program for your chosen method.</strong> For New Install or Method A, double-click <code class="notranslate" translate="no">CarillonBells.exe</code> in the intended USB installation. For Method B, start <code class="notranslate" translate="no">CarillonMigration.exe</code> instead and follow the guide to create a separate folder. Do not start CarillonBells.exe against the original database first if you intend to keep that database in its old format.</li>
         </ol>
+        <p>Windows may still warn about a newly downloaded program after extraction. ZIP packaging does not replace a publisher signature or download reputation. If a file is blocked, check its source and ask the supplier or administrator for help. See <a href="https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation">Microsoft’s explanation of SmartScreen warnings</a>.</p>
+        <p>Seasonal random music repeats each year. Enter month/day dates such as <strong>10/1</strong> through <strong>10/31</strong>, without a year. Groups and song schedules retain full dates; point at a date field to reveal its calendar button. Groups asks to save only when values actually change.</p>
+        <p>System shows one Ash Wednesday date; the older compatibility value stays synchronized automatically. For larger text, open <strong>System, then Font settings</strong>, choose a font and size, and click <strong>Check every page</strong>. When the check passes, <strong>Apply checked font</strong> saves the choice and confirms it. Restore defaults returns to the original appearance.</p>
+        <p>Saved play times display in 24-hour format. You can enter <strong>6:15 PM</strong> or <strong>18:15</strong>; both become <strong>18:15:00</strong> after saving. <strong>12:00 AM</strong> is midnight and <strong>12:00 PM</strong> is noon.</p>
+        <p>Check the Windows audio output and play a test chime before leaving the system unattended. <a href="guides/quick-start.pdf" type="application/pdf">Quick Start Guide (PDF)</a></p>
       </div>
     </section>
 
-    <section class="content-section contact-band" id="contact">
-      <div class="section-inner">
+    <section class="contact-band" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-row">
         <div>
-          <p class="eyebrow">Need help choosing a download?</p>
-          <h2>General inquiries</h2>
-          <p>Questions and comments are addressed as time permits. Limited support is available.</p>
+          <h2 id="contact-title">Questions about your bell system?</h2>
+          <p>Support is available as time permits. For upgrade questions, include the version you run today.</p>
         </div>
-        <a class="contact-link" href="mailto:churchesite@gmail.com">churchesite@gmail.com</a>
+        <div class="contact-email">
+          <span>Email us at:</span>
+          <a class="button button-primary" href="mailto:churchesite@gmail.com" translate="no"><span class="notranslate">churchesite@gmail.com</span></a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
-      <p>Westminster Chimes &amp; Carillon Bells v8.1 Portable Edition</p>
-      <p>&copy; 2026 Westminster Chimes and Carillon Bells. <a href="docs/pdf/MIT_License.pdf" type="application/pdf">MIT License (PDF)</a> &middot; <a href="index.html#privacy">Privacy &amp; analytics</a></p>
+    <div class="wrap footer-row">
+      <p><span class="notranslate" translate="no">Westminster Chimes and Carillon Bells</span> · Version 9.0</p>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#privacy">Privacy</a>
+        <a href="index.html#license">License</a>
+      </nav>
     </div>
   </footer>
+
+  <div class="gtranslate_wrapper notranslate" translate="no" aria-label="Website language"></div>
+  <script src="assets/site.js" defer></script>
 </body>
 </html>
